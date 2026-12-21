@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Sangamithirai, cybersecurity student. Animated network map in which one host is flagged and isolated." />
+<img src="assets/hero.svg" width="640" alt="Sangamithirai, cybersecurity student. Animated network map in which one host is flagged and isolated." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sangamithirai-rs)
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sangamithirairs.work@gmail.com)
