@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:161B22,100:6E7681&height=230&section=header&text=SANGAMITHIRAI&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=CYBERSECURITY%20STUDENT%20%E2%80%A2%20CHENNAI%2C%20INDIA&descAlignY=60&descSize=16&animation=fadeIn" alt="Sangamithirai, cybersecurity student" />
+<img src="assets/header.svg" width="100%" alt="Sangamithirai, cybersecurity student" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sangamithirai-rs)
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sangamithirairs.work@gmail.com)
@@ -8,35 +8,21 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:6E7681,100:000000&height=1" width="100%" alt="" />
+<br/>
 
-## About
+<img src="assets/about.svg" width="100%" alt="About: Sangamithirai, B.Tech CSE at SRM Ramapuram, Class of 2029. Building toward a career in cybersecurity, with blue team and SOC as the target. Looking for cybersecurity internships. Authorized testing only: systems I own, or have permission to test." />
 
-```text
-$ whoami
-Sangamithirai · B.Tech CSE, SRM Ramapuram · Class of 2029
+<br/>
 
-$ cat goal.txt
-Building toward a career in cybersecurity, with blue team / SOC as the target.
-Looking for cybersecurity internships.
+<img src="assets/identity.svg" width="100%" alt="Identity fingerprint generated from the username sangamithirai-rs: a SHA256 hash drawn as SSH-style random art. Not a real key. The picture is unique to this username." />
 
-$ cat rules.txt
-Authorized testing only. Systems I own, or have permission to test.
-```
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:6E7681,100:000000&height=1" width="100%" alt="" />
+<img src="assets/focus.svg" width="100%" alt="Focus: Foundations (networking, Linux, core security concepts) in progress. Automation (Python for security scripting) in progress. Blue team (log analysis, threat detection, SOC workflows) planned." />
 
-## Focus
+<br/>
 
-| Track | Objective | Status |
-|:--|:--|:--|
-| ▸ **Foundations** | Networking, Linux, and core security concepts | ![](https://img.shields.io/badge/IN_PROGRESS-000000?style=flat-square&labelColor=30363D) |
-| ▸ **Automation** | Python for security scripting | ![](https://img.shields.io/badge/IN_PROGRESS-000000?style=flat-square&labelColor=30363D) |
-| ▸ **Blue team** | Log analysis, threat detection, and SOC workflows | ![](https://img.shields.io/badge/PLANNED-6E7681?style=flat-square&labelColor=30363D) |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:6E7681,100:000000&height=1" width="100%" alt="" />
-
-## Projects
+<img src="assets/projects.svg" width="100%" alt="Projects" />
 
 <table>
   <tr>
@@ -69,9 +55,9 @@ Authorized testing only. Systems I own, or have permission to test.
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:6E7681,100:000000&height=1" width="100%" alt="" />
+<br/>
 
-## Toolkit
+<img src="assets/toolkit.svg" width="100%" alt="Toolkit" />
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
@@ -81,4 +67,6 @@ Authorized testing only. Systems I own, or have permission to test.
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E7681,50:161B22,100:000000&height=100&section=footer" width="100%" alt="" />
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="" />
