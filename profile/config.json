@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12",
-      "message": "shipped: Tab Zero and YARUKI"
+      "message": "shipped: Tab Zero, Afterglow and YARUKI"
     },
     {
       "date": "2025-08",
@@ -81,10 +81,6 @@
     {
       "name": "GitHub",
       "icon": "github"
-    },
-    {
-      "name": "Ollama",
-      "icon": "ollama"
     }
   ],
   "projects": [
@@ -141,7 +137,7 @@
     {
       "label": "Email",
       "icon": "gmail",
-      "url": "mailto:sangamithirairs.work@gmail.com",
+      "url": "mailto:rssangamithirai@gmail.com",
       "text": "say hello"
     },
     {
