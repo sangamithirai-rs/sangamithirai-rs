@@ -3,20 +3,20 @@
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: building: projects related to cybersecurity (2026-12); learning: blue team and SOC fundamentals (2026-12); shipped: Tab Zero and YARUKI (2026-12); init: started B.Tech CSE, Class of 2029 (2025-08)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: building: projects related to cybersecurity (2026-12); learning: blue team and SOC fundamentals (2026-12); shipped: Tab Zero, Afterglow and YARUKI (2026-12); init: started B.Tech CSE, Class of 2029 (2025-08)"></picture>
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, C++, Java, JavaScript, TypeScript, React, Vite, Tailwind, Supabase, Vercel, Linux, Git, GitHub, Ollama"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, C++, Java, JavaScript, TypeScript, React, Vite, Tailwind, Supabase, Vercel, Linux, Git, GitHub"></picture>
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 249 commits, 0 pullRequests, 0 issues, 1 stars, 12 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 250 commits, 0 pullRequests, 0 issues, 1 stars, 12 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 50%, TypeScript 28%, CSS 16%, Python 3%, HTML 3%"></picture>
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 267 contributions in the last year, current streak 2 days, longest streak 7 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 268 contributions in the last year, current streak 2 days, longest streak 7 days."></picture>
 </div>
 
 <div align="center">
@@ -31,7 +31,7 @@
 <div align="center">
 <a href="https://github.com/sangamithirai-rs"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" width="23%" alt="GitHub: sangamithirai-rs"></picture></a>
 <a href="https://www.linkedin.com/in/sangamithirai-rs"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="LinkedIn: in/sangamithirai-rs"></picture></a>
-<a href="mailto:sangamithirairs.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="Email: say hello"></picture></a>
+<a href="mailto:rssangamithirai@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="Email: say hello"></picture></a>
 <a href="https://mithiraiii.linklee.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="All links: mithiraiii.linklee.in"></picture></a>
 </div>
 
