@@ -1,0 +1,158 @@
+{
+  "username": "sangamithirai-rs",
+  "name": "Sangamithirai",
+  "nameBreak": "SANGAMITHIRAI",
+  "role": "Cybersecurity student · B.Tech CSE, SRM Ramapuram",
+  "location": "Chennai, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "left": 95,
+    "top": 100,
+    "width": 900,
+    "height": 900
+  },
+  "about": [
+    {
+      "date": "2026-12",
+      "message": "building: this profile, one square at a time"
+    },
+    {
+      "date": "2026-12",
+      "message": "learning: blue team and SOC fundamentals"
+    },
+    {
+      "date": "2026-12",
+      "message": "shipped: Tab Zero and YARUKI"
+    },
+    {
+      "date": "2025-08",
+      "message": "init: started B.Tech CSE, Class of 2029"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Ollama",
+      "icon": "ollama"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Afterglow",
+      "repo": "sangamithirai-rs/Afterglow",
+      "url": "https://github.com/sangamithirai-rs/Afterglow",
+      "description": "Create, share and view experiences, with public, private, unlisted and invite-only options.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Supabase",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "Tab Zero",
+      "repo": "sangamithirai-rs/tab-zero",
+      "url": "https://github.com/sangamithirai-rs/tab-zero",
+      "description": "Local-first spatial canvas that turns scattered tabs into connected, searchable context.",
+      "language": null,
+      "tags": [
+        "React",
+        "Vite",
+        "local-first"
+      ]
+    },
+    {
+      "name": "YARUKI",
+      "repo": "sangamithirai-rs/YARUKI",
+      "url": "https://github.com/sangamithirai-rs/YARUKI",
+      "description": "Academic productivity platform for subjects, marks, assignments and a study planner.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Supabase",
+        "Vite"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/sangamithirai-rs",
+      "text": "sangamithirai-rs"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sangamithirai-rs",
+      "text": "in/sangamithirai-rs"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:sangamithirairs.work@gmail.com",
+      "text": "say hello"
+    },
+    {
+      "label": "All links",
+      "icon": "link",
+      "url": "https://mithiraiii.linklee.in/",
+      "text": "mithiraiii.linklee.in"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  }
+}
