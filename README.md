@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: building: this profile, one square at a time (2026-12); learning: blue team and SOC fundamentals (2026-12); shipped: Tab Zero and YARUKI (2026-12); init: started B.Tech CSE, Class of 2029 (2025-08)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: building: projects related to cybersecurity (2026-12); learning: blue team and SOC fundamentals (2026-12); shipped: Tab Zero and YARUKI (2026-12); init: started B.Tech CSE, Class of 2029 (2025-08)"></picture>
 </div>
 
 <div align="center">
@@ -11,19 +11,19 @@
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 240 commits, 18 pullRequests, 7 issues, 6 stars, 12 repos (sample data)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 52%, Python 19%, JavaScript 14%, CSS 9%, HTML 6% (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 249 commits, 0 pullRequests, 0 issues, 1 stars, 12 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 50%, TypeScript 28%, CSS 16%, Python 3%, HTML 3%"></picture>
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 852 contributions in the last year, current streak 0 days, longest streak 13 days. (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 267 contributions in the last year, current streak 2 days, longest streak 7 days."></picture>
 </div>
 
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-head-dark.svg"><img src="profile/cards/projects-head-light.svg" width="100%" alt="Projects: 3 repositories"></picture>
 <br>
 <a href="https://github.com/sangamithirai-rs/Afterglow"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" width="49%" alt="Afterglow: Create, share and view experiences, with public, private, unlisted and invite-only options. TypeScript, React, Supabase, Vercel."></picture></a>
-<a href="https://github.com/sangamithirai-rs/tab-zero"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Tab Zero: Local-first spatial canvas that turns scattered tabs into connected, searchable context. React, Vite, local-first."></picture></a>
+<a href="https://github.com/sangamithirai-rs/tab-zero"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Tab Zero: Local-first spatial canvas that turns scattered tabs into connected, searchable context. JavaScript, React, Vite, local-first."></picture></a>
 <br>
 <a href="https://github.com/sangamithirai-rs/YARUKI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="YARUKI: Academic productivity platform for subjects, marks, assignments and a study planner. TypeScript, React, Supabase, Vite."></picture></a>
 </div>
