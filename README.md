@@ -16,7 +16,7 @@
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 309 contributions in the last year, current streak 2 days, longest streak 7 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 309 contributions in the last year, current streak 0 days, longest streak 7 days."></picture>
 </div>
 
 <div align="center">
